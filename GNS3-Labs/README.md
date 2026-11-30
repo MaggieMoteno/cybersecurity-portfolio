@@ -1,8 +1,16 @@
-GNS3 Labs
+# GNS3 Labs
+
 This folder contains networking and cybersecurity labs created using GNS3.
 
-Labs
-Basic Network Setup
-VLAN Configuration
-Static Routing
-DHCP Configuration
+## Completed Labs
+
+### 1. Basic Network Connectivity Lab
+
+- Connected two PCs through a switch
+- Configured IP addresses
+- Tested connectivity using ping
+- Verified successful communication between devices
+
+**Lab Report:** [Basic Network Connectivity Lab](basic-network-lab.md)
+
+---
