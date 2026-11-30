@@ -7,6 +7,8 @@ To configure two PCs on the same network and verify connectivity.
 ## Topology
 
 PC1 ---- Switch ---- PC2
+## Screenshot
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/18909a36-af07-4a8f-836a-d7f67c435fba" />
 
 ## IP Configuration
 
