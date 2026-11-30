@@ -40,9 +40,9 @@ I am currently enrolled in a 6-month cybersecurity bootcamp where I am gaining e
 
 ### Cybersecurity Labs
 
-- Wireshark Analysis (Coming Soon)
-- Nmap Scanning Lab (Coming Soon)
-- Linux Security Lab (Coming Soon)
+- Wireshark Analysis 
+- Nmap Scanning Lab 
+- Linux Security Lab 
 
 ---
 
